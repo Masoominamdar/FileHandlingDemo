@@ -1,0 +1,12 @@
+Java is a powerful programming language.
+File handling is an important concept in Java.
+It allows reading and writing data.
+BufferedReader improves performance.
+FileReader reads characters one by one.
+This project demonstrates file operations.
+Counting words is useful.
+Counting lines helps analysis.
+Unique words show vocabulary.
+Java is platform independent.
+Learning Java builds strong fundamentals.
+Practice improves coding skills.
